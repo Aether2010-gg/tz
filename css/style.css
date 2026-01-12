@@ -1,0 +1,68 @@
+h1{
+color: blue;
+}
+.nur{
+    color: rgb(127, 14, 27);
+}
+
+#aibar{
+    color: black;
+}
+.aiba{
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+span{
+    color: green    ;
+}
+.box{
+    width:100px;
+    height:200px;
+    background: linear-gradient(red,blue,black);
+    border-radius: 50px;
+    border: 2px solid black;
+}
+.car{
+    width: 400px;
+    height: auto;
+    border: 2px solid black ;
+    border-radius: 1px ;
+}
+.box2{
+    width: 200px;
+    height: 200px;
+    background: black;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFodgxBkKYiaVRJQcOi1ShtYTl4ZWFSTu2jg&s);
+    background-repeat:no-repeat;
+    background-size: 200px 200px;   
+}
+
+.box2 h1, p{
+color: white;
+}
+.item{
+    background-color: rgb(74, 5, 138);
+    width: 100px;
+    height: 100px;
+}
+
+.row{
+    display: flex;
+
+}
+.box3{
+width: 100px;
+height: 100px;
+background-color: green;
+}
+.box3:hover{
+    background-color: blue;
+    border-radius: 50px;
+    transition: 1s;
+}
+.home:hover{
+    width: 200px;
+    height: auto;
+    transition: 1s;
+}

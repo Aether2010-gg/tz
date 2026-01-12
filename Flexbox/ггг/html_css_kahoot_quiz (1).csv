@@ -1,0 +1,23 @@
+Question,Correct answer,Incorrect answer 1,Incorrect answer 2,Incorrect answer 3
+Что означает аббревиатура HTML?,<b>Hyper Text Markup Language</b>,Hyper Text Marking Language,Hyper Text Makeup Language,Home Tool Markup Language
+Какой тег используется для самого большого заголовка в HTML?,<b><h1></b>,<h6>,<header>,<title>
+Какой атрибут используется для добавления изображения в HTML?,<b>src</b>,href,img,alt
+Какой тег используется для создания ссылки?,<b><a></b>,<link>,<href>,<url>
+Что означает аббревиатура CSS?,<b>Cascading Style Sheets</b>,Computer Style Sheets,Creative Style Sheets,Colorful Style Sheets
+Где правильно подключать CSS к HTML-документу?,<b>Внутри тега <style> в <head></b>,Внутри тега <body>,Внутри тега <html>,После закрытия </html>
+Как задать фон для всей веб-страницы в CSS?,"<b>body { background-image: url(""image.jpg""); }</b>","background: url(""image.jpg"");","bg-image: ""image.jpg"";","img { background: ""image.jpg""; }"
+Как задать красный цвет текста с помощью CSS?,<b>color: red;</b>,text-color: red;,font-color: red;,style: red;
+Какой символ используется для обозначения класса в CSS?,<b>.</b>,#,/,@
+Какой тег используется для создания списка с маркерами?,<b><ul></b>,<list>,<ol>,<li>
+Какой тег используется для создания таблицы в HTML?,<b><table></b>,<tab>,<tr>,<td>
+Какой тег используется для добавления строки в таблицу?,<b><tr></b>,<row>,<td>,<th>
+Какой тег используется для ввода текста пользователем?,<b><input></b>,<enter>,<textarea>,<text>
+Какой тег используется для создания нумерованного списка?,<b><ol></b>,<ul>,<li>,<list>
+Какой тег используется для выделения жирного текста?,<b><strong></b>,<bold>,<b>,<em>
+Какой тег используется для вставки видео в HTML?,<b><video></b>,<vid>,<media>,<movie>
+Какой тег используется для добавления строки в форму?,<b><input></b>,<line>,<text>,<field>
+Что делает тег <br> в HTML?,<b>Переносит текст на новую строку</b>,Делает текст жирным,Вставляет горизонтальную линию,Создаёт отступ
+Какой тег используется для создания формы на веб-странице?,<b><form></b>,<input>,<field>,<submit>
+Где правильно указывать основной контент HTML-документа?,<b>Внутри <body></b>,Внутри <html>,Внутри <footer>,Внутри <head>
+Какой тег используется для вставки аудио на веб-страницу?,<b><audio></b>,<media>,<mp3>,<sound>
+Какой тег используется для создания горизонтальной линии на странице?,<b><hr></b>,<border>,<line>,<div>

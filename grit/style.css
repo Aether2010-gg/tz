@@ -1,0 +1,25 @@
+.grid{
+    display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+.item{
+  background-color: blue;  
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 20px;
+}
+.ff{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+   
+}
+.dd{
+ background-color: rgb(84, 84, 121);
+    color: wheat;
+    padding: 20px;
+    text-align: center;
+    font-size: 20px;
+}

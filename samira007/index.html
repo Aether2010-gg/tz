@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Swiper demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Demo styles -->
+  <style>
+    html,
+  
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+   <nav>
+        <a href="./index 3.html">хобби</a>
+        <a href="./index.html">мои любимые фильмы</a>
+        <a href="./index1.html">я</a>
+        <a href="./index2.html">моя семья</a>
+    </nav>
+  <!-- Swiper -->
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./img/аячы.jpg" alt="cvg "></div>
+      <div class="swiper-slide"><img src="./img/ифрит.jpg" alt="vtrgbr"></div>
+      <div class="swiper-slide"><img src="./img/кара дуба.jpg" alt="vy6hhbyh"></div>
+      <div class="swiper-slide"><img src="./img/марат.jpg" alt="v5thtjhg"></div>
+      <div class="swiper-slide"><img src="./img/напарник.jpg" alt="cvtbynmu"></div>
+      <div class="swiper-slide"><img src="./img/полчанки.jpg" alt="tbttnmu "></div>
+      <div class="swiper-slide"><img src="./img/унчукпа.jpg" alt="fvb "></div>
+      <div class="swiper-slide"><img src="./img/ханюийке.jpg" alt="cvbnt"></div>
+      <div class="swiper-slide"><img src="./img/щч.jpg" alt="cvb  "></div>
+    </div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      pagination: {
+        el: ".swiper-pagination",
+        dynamicBullets: true,
+      },
+    });
+  </script>
+</body>
+
+</html>

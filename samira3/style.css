@@ -1,0 +1,16 @@
+.gg{
+    display: flex;
+    justify-content: space-around;
+}
+.uu{
+   height: 100vh;
+  background-image: url(./img/IMAGE\ \(1\).png);
+  background-position:center ;
+  background-repeat: no-repeat;
+  background-size: cover;
+ align-items: center;
+}
+.tt{
+    display: flex;
+    justify-content: space-around;
+}
