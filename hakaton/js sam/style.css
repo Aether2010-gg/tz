@@ -1,0 +1,17 @@
+.ff{
+    margin-left: 40px;
+    width: 100px;
+    height: 200px;
+    background-color: rgb(59, 58, 58);
+    border-radius: 10px;
+}
+
+.cr{
+    margin-top: 10px;
+    margin-left: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #111;
+    border-radius: 50%;
+    transition: 0.3s;
+}

@@ -1,0 +1,41 @@
+// // $bgc:black;
+// // $cl:white;
+
+// // header{
+// //     background-color: $bgc;
+// //     color: $cl;
+// // }
+
+// @mixin btn {
+//     padding: 10px 20px;
+//     border-radius: 10px;
+//     border: none;
+//     cursor: pointer;
+// }
+
+// .btn1{
+//     @include btn;
+//     background-color: blue;
+// }
+
+// .btn2{
+//      @include btn;
+//     background-color: red;
+// }
+
+$bgc:rgb(76, 41, 212);
+$cl:white;
+
+    .card{
+       background-color:$bgc;
+       color:$cl;
+       padding: 10px;
+       border-radius: 10px;
+   width: 30%;
+   text-align: center;
+    }
+
+    .card img{
+     border-radius: 10px;
+     width: 100%;
+    }

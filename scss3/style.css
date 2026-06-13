@@ -1,0 +1,15 @@
+.card {
+  background-color: rgb(76, 41, 212);
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  width: 30%;
+  text-align: center;
+}
+
+.card img {
+  border-radius: 10px;
+  width: 100%;
+}
+
+/*# sourceMappingURL=style.css.map */

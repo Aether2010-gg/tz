@@ -1,0 +1,101 @@
+.cc{
+    background-image: url(https://mos-renue-fitness.21.oml.ru/thumb/2/aZgcpXyuerV9ChdmPj61kA/2356r1570/d/tpl25_54555451.jpg);
+    height: 800px;
+}
+
+.cl{
+    display: flex;
+    justify-content: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    color: white;
+    font-size: 25px;
+}
+
+.cl button{
+   background-color: rgb(245, 68, 68);
+   width:300px;
+   height:50px;
+   border-radius: 10px;
+   color: white;
+   border: none;
+}
+
+
+nav{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-around;
+    gap: 150px;
+    font-size: larger;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.dd{
+    background-color: rgb(255, 69, 69);
+    height: 25px;
+}
+
+
+.c{
+    margin-top: 100px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.j button{
+    color: white;
+    background-color: rgb(255, 62, 62);
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.va{
+    display: flex;
+    justify-content: space-around;
+     margin-top: 100px;
+}
+
+.va button{
+        color: white;
+    background-color: rgb(255, 62, 62);
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.bb{
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.bb img{
+    width: 700px;
+    height: 1000px;
+}
+
+.v{
+    margin-top: 300px;
+}
+
+.n{
+    background-image: url("https://mos-renue-fitness.21.oml.ru/thumb/2/erH3xi-0qnEHSh-Spl-Dzw/2000r1600/d/tpl25_54547195_2.jpg" );
+    width: 1550px;
+    height: 250px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+.f{
+    margin-top: 100px;
+}
+
+
+.p{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100px;
+}

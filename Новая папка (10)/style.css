@@ -1,0 +1,59 @@
+body{
+    background-color: rgb(213, 213, 211);
+}
+
+.hed{
+    display: flex;
+   justify-content: space-around;
+    gap: 25px;
+}
+
+.div{
+    background-color: black;
+    color: white;
+    border-radius: 34px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.div h1{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.kl{
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+
+.dd{
+    background-color: white;
+    border-radius: 20px;
+    width: 240px;
+   text-align: center;
+   padding: 20px;
+}
+
+.vv{
+    background-color: white;
+    border-radius: 20px;
+    width: 240px;
+   text-align: center;
+   padding: 20px;
+}
+
+.jj{
+    background-color: white;
+    border-radius: 20px;
+    width: 240px;
+       text-align: center;
+       padding: 20px;
+}
+
+.sh{
+    color: rgb(137, 128, 128);
+}
+

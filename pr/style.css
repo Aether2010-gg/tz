@@ -1,0 +1,41 @@
+table, tr, th, td {
+    border: 2px  solid black;
+    width: 100vh;
+}
+
+table, tr, th, td {
+    border: 2px  solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+ padding: 15px;
+}
+
+.zag{
+    background-color: rgb(247, 194, 157);
+    color: rgb(0, 0, 0);
+}
+
+tr:hover {
+    background-color: rgba(127, 127, 127, 0.551);
+}
+
+.zag :hover {
+    color: black;
+}
+
+table, tr, th, td { 
+    border-collapse: collapse;
+   
+}
+
+tr:hover {
+    background-color: rgba(126, 196, 196, 0.551);
+}
+
+
+
+
+

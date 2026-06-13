@@ -1,0 +1,19 @@
+.vv{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 25px;
+}
+
+.vv img{
+    width: 400px;
+    height: 300px;
+
+}
+
+.h{
+    margin-top: 100px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-around;
+}

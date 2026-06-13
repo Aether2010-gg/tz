@@ -1,0 +1,389 @@
+.rod{
+    display: flex;
+    justify-content: space-between  ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-decoration: none;
+    color: black;
+}
+.rod nav{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.surr{
+    background-color: rgb(128, 128, 240);
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+.rod button{
+    background-color: rgb(3, 206, 30);
+    border-radius: 15px;
+    width: 150px;
+    height: 40px            ;
+    border: none;
+}
+
+.but button{
+    border-radius:15px ;
+    color: white;
+    background-color: rgb(98, 240, 98);
+    border: none;
+}
+
+.sam{
+    margin-top: 100px;
+}
+
+
+.glaw{
+    background-color: rgb(105, 105, 232);
+    color: rgb(246, 246, 246);
+    border-radius: 15px;
+    padding: 50px;
+
+}
+
+.glaw button{
+    background-color: rgb(91, 227, 91);
+    border-radius: 15px;
+    color: white;
+    border: none;
+}
+
+.roditel{
+    background-color: rgb(105, 105, 232) ;
+     color: rgb(246, 246, 246);
+    border-radius: 15px;
+    padding: 50px;
+
+}
+ 
+.roditel button{
+    background-color: rgb(91, 227, 91);
+    border-radius: 15px;
+    color: white;
+    border: none;
+    }
+
+.glaww{
+       background-color: rgb(105, 105, 232) ;
+     color: rgb(246, 246, 246);
+    border-radius: 15px;
+    padding: 50px; 
+}
+
+.class{ 
+    background-color: rgb(105, 105, 232);
+    color: white;
+
+    border-radius: 15px;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-around;
+}
+
+.gap{
+    display: flex;
+    justify-content: space-around;
+}
+
+.russ{
+    margin-top:100px;
+}
+
+.duv{
+ display: flex;
+ justify-content: space-around;
+ gap: 200px;
+}
+
+.link{
+        display: flex;
+    justify-content: space-around;
+}
+
+
+.vs{
+background-color:  rgb(105, 105, 232);
+color: white;
+display: flex;
+justify-content: space-around;
+
+}
+
+
+.sirr{
+ margin-top: 140px;
+}
+
+.vs button{
+       background-color: rgb(91, 227, 91);
+    border-radius: 5px;
+    padding: 10px;
+    color: white;
+    border: none; 
+}
+
+.porag{
+    display: flex;
+    justify-content: space-around;
+    gap: -1;
+}
+.sam button{
+        background-color: rgb(91, 227, 91);
+    border-radius: 15px;
+    color: white;
+    border: none;
+}
+
+.glaw-1{
+    display: flex;
+    justify-content: space-around;
+    gap: 100px;
+}
+
+.glaw-1 h1{
+    color: rgb(0, 198, 36);
+}
+
+.glaw-2{
+    display: flex;
+    justify-content: space-around;
+    gap: 100px;
+}
+
+.glaw-2 h1{
+    color: rgb(0, 198, 36);
+}
+
+
+.glaw-3{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+}
+
+.glaw-3 h1{
+    color: rgb(0, 198, 36);
+}
+
+.glaw-4{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+}
+
+.glaw-4 h1{
+    color: rgb(0, 198, 36);
+}
+
+.glaw-5{
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+}
+
+.glaw-5 h1{
+    color: rgb(0, 198, 36);
+}
+
+
+
+
+
+.sami {
+ display: flex;
+ justify-content: space-around;
+ gap: 18px;
+ margin-top: 100px;
+}
+
+.ss{
+     display: flex;
+ justify-content: space-around;
+ gap: 18px;
+ margin-top: 100px;
+}
+
+.ff{
+         display: flex;
+ justify-content: space-around;
+ gap: 18px;
+ margin-top: 100px;
+}
+
+.hh{
+         display: flex;
+ justify-content: space-around;
+ gap: 18px;
+ margin-top: 100px;
+}
+
+.aa{
+             display: flex;
+ justify-content: space-around;
+ gap: 18px;
+ margin-top: 100px;
+}
+
+.img{
+    display: flex;
+    justify-content: space-around;
+    gap: 18px;
+  
+}
+
+.img img{
+    margin: 1px;
+    height: 190px;
+}
+
+.img button{
+     background-color: rgb(24, 173, 223);
+     border: none;
+     border-radius: 3px;
+     padding: 10px;
+}
+
+
+.semeen{
+  display: grid;
+  grid-template-columns:repeat(5,200px) ;
+  grid-template-rows:repeat(5,170px) ;
+  gap: 10px;
+}
+.card2 img{
+  width: 110px;
+}
+.card2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 170px;
+  background-color: whitesmoke;
+  border: none;
+  border-radius: 8px;
+}
+
+
+  .bebe {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: white;
+  border-radius: 16px;
+  width: 100%;
+  gap: 10px;
+  height: 210px;
+background-color: rgb(110, 110, 186);
+}
+.bjk{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+nav{
+  gap: 30px;
+}
+  
+.vj{
+    display: flex;
+    justify-content: space-around;
+}
+
+.semen{
+  display: grid;
+  grid-template-columns:repeat(2,350px) ;
+  grid-template-rows:repeat(2,300px) ;
+}
+
+.card{
+  width: 300px;
+  height: 250px;
+  border-radius: 12px;
+  background: #f5f5f5;
+  
+}
+
+.ooa{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: white;
+  border-radius: 16px;
+  width: 100%;
+  gap: 10px;
+  height: 210px;
+background-color: rgb(110, 110, 186);
+}
+.ooa img{
+  width: 220px;
+}
+
+.jjk{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.kjk{
+  display: flex;
+  justify-content: center;
+}
+
+.seemen{
+  display: grid;
+  grid-template-columns:repeat(3,370px) ;
+  grid-template-rows:repeat(3,300px) ;
+  gap: 30px;
+}
+.seemen img {
+  width: 250px;
+}
+
+.main2{
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+   background-color: rgb(133, 149, 228);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+}
+
+
+.ooa{
+    border-radius: 10px;
+}
+
+.ooa button{
+    background-color: aquamarine;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+.glaww button{
+    background-color: rgb(79, 223, 175);
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+.vap{
+   display: flex;
+   justify-content: space-around;
+   gap: 15px;
+}
+
+.sir{
+    
+}

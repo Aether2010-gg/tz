@@ -1,0 +1,99 @@
+.d{
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+}
+
+.div{
+    display: flex;
+    justify-content: space-around;
+}
+
+.g{
+    margin-top: 100px;
+}
+
+
+.h{
+    color: rgb(167, 47, 47);
+}
+
+.b{
+ border-radius: 10px;
+        color: black;
+    background-color: rgb(138, 0, 0);
+    padding: 15px;
+    border: none;
+    box-shadow: rgb(219, 11, 11);
+}
+
+.f{
+    color: rgb(0, 0, 0);
+    border-color: rgb(0, 0, 0);
+    background-color: transparent;
+    padding: 15px;
+ border-radius: 10px;
+}
+
+.dd{
+     
+    display: flex;
+    justify-content: space-around;
+}
+
+.hh{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.ss{
+     margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.h7{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+
+
+.clas{
+    display: flex;
+    justify-content: center;
+}
+
+.cl{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.cl button{
+    background-color: rgb(246, 246, 124);
+    width: 100px;
+    height: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: none;
+}
+
+.vl{
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    margin-top: 50px;
+}
+
+
+.card {
+        color: rgb(0, 0, 0);
+    border-color: black;
+    background-color: transparent;
+    padding: 15px;
+ border-radius: 10px;
+}
+

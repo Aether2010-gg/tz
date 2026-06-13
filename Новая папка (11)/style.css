@@ -1,0 +1,44 @@
+/* body{
+  background-color: azure;
+  color: rgb(0, 0, 0);
+  font-family: 'Courier New', Courier, monospace;
+  
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: brown;
+}
+
+.div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.btn{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: blueviolet;
+    cursor: pointer;
+}
+
+.btn :hover{
+  transform: translateY(-10px);
+  transition: 1s;
+} */
+ 
+
+ .card{
+    width: 250px;
+    background: rgb(223, 157, 157);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0, 0.1);
+    text-decoration: none;
+    color: black;
+ } 
+

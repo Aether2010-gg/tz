@@ -1,0 +1,138 @@
+.body{
+    font-family: 'Courier New', Courier, monospace;
+}
+.container{
+   background-image: url(./img/IMAGE\ \(7\).png);
+   height: 950px;
+}
+.div{
+
+      display: flex;
+    justify-content:  flex-end;
+
+color: white;
+}
+
+.div button{
+    color: black;
+    background-color: rgb(211, 120, 0);
+    padding: 15px;
+    border: none;
+}
+
+.sur{
+    color: white;
+    text-align: center;
+    margin-top: 200px;
+}
+
+.vv{
+ display: flex;
+    justify-content:  flex-end;
+
+        color: black;
+    background-color: rgb(211, 120, 0);
+    padding: 15px;
+    border: none;
+    
+}
+
+.h4{
+    color: rgb(255, 255, 255);
+    border-color: white;
+    background-color: transparent;
+    padding: 15px;
+     display: flex;
+    justify-content:  flex-end;
+}
+
+.btn{
+ display: flex;
+ justify-content: center;
+ margin-top: 20px;
+ gap: 25px;
+}
+
+.img{
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+.sa h3{
+    color: red;
+}
+
+.ss{
+    display: flex;
+    justify-content: space-around;
+}
+
+.sa{
+    margin-top: 50px;
+}
+
+.h3{
+    margin-top: 60px;
+        color: rgb(12, 11, 11);
+    border-color: rgb(24, 24, 24);
+    background-color: transparent;
+    padding: 15px;
+     display: flex;
+    justify-content:  flex-end;
+}
+
+.dd h3{
+    
+    color: red;
+}
+
+.dd{
+    margin-left: 30px;
+}
+
+.ff{
+    margin-left: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.jj{
+    margin-top: 60px;
+       margin-left: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.aa{
+    background-image: url(./img/IMAGE\ \(16\).png);
+    padding: 110px;
+}
+
+.gg{
+
+        color: black;
+    background-color: rgb(211, 120, 0);
+    padding: 15px;
+    border: none;
+    
+}
+
+.h3{
+    color: rgb(0, 0, 0);
+    border-color: rgb(0, 0, 0);
+    background-color: transparent;
+    padding: 15px;
+
+}
+
+
+.ll{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.zz{
+    margin-top: 70px;
+}

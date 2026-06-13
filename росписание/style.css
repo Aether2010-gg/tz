@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(200, 146, 250);
+}
+
+
+table, tr, th, td {
+    border: 2px  solid black;
+    width: 100vh;
+}
+
+
+table, tr, th, td {
+    border: 2px  solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+
+table, tr, th, td {
+    padding: 2vh;
+}
+
+
+.bs{
+    background-color: rgb(236, 234, 115);
+    color: brown;
+}
+
+table{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+}
+
+table tr:hover {
+    background-color: rgb(152, 152, 152);
+}
+
+th{
+
+    background: linear-gradient(90deg, rgb(88, 88, 183), rgb(105, 230, 105));
+    color: white;
+}
+
